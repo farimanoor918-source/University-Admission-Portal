@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Education Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-container">
+
+    <div class="form-header">
+
+        <h1>Education Details</h1>
+
+        <p>Step 2 of 4</p>
+
+    </div>
+
+
+    <form id="educationForm" class="form-box">
+
+        <h2>Matric / O-Level</h2>
+
+        <div class="form-grid">
+
+            <div>
+                <label>Board</label>
+
+                <input
+                    type="text"
+                    id="matricBoard"
+                    placeholder="Enter board"
+                    required
+                >
+            </div>
+
+
+            <div>
+                <label>Passing Year</label>
+
+                <input
+                    type="number"
+                    id="matricYear"
+                    placeholder="2024"
+                    required
+                >
+            </div>
+
+
+            <div>
+                <label>Total Marks</label>
+
+                <input
+                    type="number"
+                    id="matricTotal"
+                    placeholder="1100"
+                    required
+                >
+            </div>
+
+
+            <div>
+                <label>Obtained Marks</label>
+
+                <input
+                    type="number"
+                    id="matricObtained"
+                    placeholder="950"
+                    required
+                >
+            </div>
+
+        </div>
+
+
+        <label>Matric Result Card</label>
+
+        <input
+            type="file"
+            id="matricResult"
+            accept=".jpg,.jpeg,.png,.pdf"
+            required
+        >
+
+
+        <h2 class="section-gap">
+            Intermediate / A-Level
+        </h2>
+
+
+        <div class="form-grid">
+
+            <div>
+                <label>Program</label>
+
+                <select id="interProgram" required>
+
+                    <option value="">
+                        Select Program
+                    </option>
+
+                    <option>FSc Pre-Engineering</option>
+
+                    <option>FSc Pre-Medical</option>
+
+                    <option>ICS</option>
+
+                    <option>FA</option>
+
+                    <option>I.Com</option>
+
+                </select>
+
+            </div>
+
+
+            <div>
+                <label>Board</label>
+
+                <input
+                    type="text"
+                    id="interBoard"
+                    placeholder="Enter board"
+                    required
+                >
+            </div>
+
+
+            <div>
+                <label>Passing Year</label>
+
+                <input
+                    type="number"
+                    id="interYear"
+                    placeholder="2026"
+                    required
+                >
+            </div>
+
+
+            <div>
+                <label>Total Marks</label>
+
+                <input
+                    type="number"
+                    id="interTotal"
+                    placeholder="1200"
+                    required
+                >
+            </div>
+
+
+            <div>
+                <label>Obtained Marks</label>
+
+                <input
+                    type="number"
+                    id="interObtained"
+                    placeholder="1000"
+                    required
+                >
+            </div>
+
+        </div>
+
+
+        <label>Intermediate Result Card</label>
+
+        <input
+            type="file"
+            id="interResult"
+            accept=".jpg,.jpeg,.png,.pdf"
+            required
+        >
+
+
+        <div class="buttons">
+
+            <button
+                type="button"
+                class="back-btn"
+                onclick="goBack('personal.html')"
+            >
+                ← Back
+            </button>
+
+
+            <button type="submit">
+                Save & Continue →
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

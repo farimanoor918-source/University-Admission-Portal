@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Review Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-container">
+
+    <div class="form-header">
+
+        <h1>Review Your Application</h1>
+
+        <p>Step 4 of 4</p>
+
+    </div>
+
+
+    <div class="review-box">
+
+        <div class="photo-area">
+
+            <img
+                id="reviewPhoto"
+                src=""
+                alt="Profile Photo"
+            >
+
+        </div>
+
+
+        <h2>Personal Details</h2>
+
+
+        <div class="details-grid">
+
+            <p>
+                <b>Name:</b>
+                <span id="rName"></span>
+            </p>
+
+            <p>
+                <b>Father Name:</b>
+                <span id="rFather"></span>
+            </p>
+
+            <p>
+                <b>CNIC:</b>
+                <span id="rCnic"></span>
+            </p>
+
+            <p>
+                <b>Date of Birth:</b>
+                <span id="rDob"></span>
+            </p>
+
+            <p>
+                <b>Gender:</b>
+                <span id="rGender"></span>
+            </p>
+
+            <p>
+                <b>Phone:</b>
+                <span id="rPhone"></span>
+            </p>
+
+            <p>
+                <b>Email:</b>
+                <span id="rEmail"></span>
+            </p>
+
+            <p>
+                <b>City:</b>
+                <span id="rCity"></span>
+            </p>
+
+        </div>
+
+
+        <p>
+            <b>Address:</b>
+            <span id="rAddress"></span>
+        </p>
+
+
+        <h2>Education</h2>
+
+
+        <div class="details-grid">
+
+            <p>
+                <b>Matric Board:</b>
+                <span id="rMatricBoard"></span>
+            </p>
+
+            <p>
+                <b>Matric Marks:</b>
+                <span id="rMatricMarks"></span>
+            </p>
+
+            <p>
+                <b>Intermediate:</b>
+                <span id="rInterProgram"></span>
+            </p>
+
+            <p>
+                <b>Intermediate Board:</b>
+                <span id="rInterBoard"></span>
+            </p>
+
+            <p>
+                <b>Intermediate Marks:</b>
+                <span id="rInterMarks"></span>
+            </p>
+
+        </div>
+
+
+        <h2>Uploaded Documents</h2>
+
+        <div class="document-list">
+
+            <p>✓ Profile Photo</p>
+
+            <p>
+                ✓ Matric Result Card:
+                <span id="rMatricFile"></span>
+            </p>
+
+            <p>
+                ✓ Intermediate Result Card:
+                <span id="rInterFile"></span>
+            </p>
+
+        </div>
+
+
+        <h2>Program Preferences</h2>
+
+
+        <ol class="program-list">
+
+            <li id="rProgram1"></li>
+
+            <li id="rProgram2"></li>
+
+            <li id="rProgram3"></li>
+
+        </ol>
+
+
+        <p>
+            <b>Campus:</b>
+            <span id="rCampus"></span>
+        </p>
+
+
+        <div class="buttons">
+
+            <button
+                class="back-btn"
+                onclick="goBack('programs.html')"
+            >
+                Edit
+            </button>
+
+
+            <button onclick="submitApplication()">
+                Submit Application ✓
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

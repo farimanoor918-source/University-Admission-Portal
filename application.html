@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Application Generated</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-container">
+
+    <div class="application-box">
+
+        <div class="success">
+            ✓
+        </div>
+
+
+        <h1>Application Submitted Successfully</h1>
+
+        <p>
+            Your admission application has been generated.
+        </p>
+
+
+        <div class="application-number">
+
+            Application No:
+
+            <strong id="applicationNumber"></strong>
+
+        </div>
+
+
+        <div class="generated-application">
+
+
+            <div class="application-top">
+
+                <div>
+
+                    <h2>
+                        UNIVERSITY ADMISSION APPLICATION
+                    </h2>
+
+                    <p>
+                        Admission Session 2026
+                    </p>
+
+                </div>
+
+
+                <img
+                    id="appPhoto"
+                    src=""
+                    alt="Applicant Photo"
+                >
+
+            </div>
+
+
+            <h3>Personal Information</h3>
+
+
+            <div class="details-grid">
+
+                <p>
+                    <b>Name:</b>
+                    <span id="aName"></span>
+                </p>
+
+                <p>
+                    <b>Father Name:</b>
+                    <span id="aFather"></span>
+                </p>
+
+                <p>
+                    <b>CNIC:</b>
+                    <span id="aCnic"></span>
+                </p>
+
+                <p>
+                    <b>Date of Birth:</b>
+                    <span id="aDob"></span>
+                </p>
+
+                <p>
+                    <b>Gender:</b>
+                    <span id="aGender"></span>
+                </p>
+
+                <p>
+                    <b>Phone:</b>
+                    <span id="aPhone"></span>
+                </p>
+
+                <p>
+                    <b>Email:</b>
+                    <span id="aEmail"></span>
+                </p>
+
+                <p>
+                    <b>City:</b>
+                    <span id="aCity"></span>
+                </p>
+
+            </div>
+
+
+            <p>
+                <b>Address:</b>
+                <span id="aAddress"></span>
+            </p>
+
+
+            <h3>Education</h3>
+
+
+            <p>
+                <b>Matric:</b>
+                <span id="aMatric"></span>
+            </p>
+
+
+            <p>
+                <b>Intermediate:</b>
+                <span id="aIntermediate"></span>
+            </p>
+
+
+            <h3>Uploaded Documents</h3>
+
+
+            <div class="document-list">
+
+                <p>
+                    ✓ Profile Photo
+                </p>
+
+                <p>
+                    ✓ Matric Result Card:
+                    <span id="aMatricFile"></span>
+                </p>
+
+                <p>
+                    ✓ Intermediate Result Card:
+                    <span id="aInterFile"></span>
+                </p>
+
+            </div>
+
+
+            <h3>Program Preferences</h3>
+
+
+            <ol>
+
+                <li id="aProgram1"></li>
+
+                <li id="aProgram2"></li>
+
+                <li id="aProgram3"></li>
+
+            </ol>
+
+
+            <p>
+                <b>Campus:</b>
+                <span id="aCampus"></span>
+            </p>
+
+
+            <div class="status">
+
+                Application Status:
+                <b>Submitted</b>
+
+            </div>
+
+        </div>
+
+
+        <div class="buttons no-print">
+
+            <button onclick="window.print()">
+                Print / Save as PDF
+            </button>
+
+
+            <button onclick="generateChallan()">
+                Generate Challan
+            </button>
+
+
+            <button
+                class="back-btn"
+                onclick="location.href='programs.html'"
+            >
+                Back 
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Admission Challan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <div class="challan-container">
+
+
+        <div class="challan-header">
+
+            <div class="challan-logo">
+                🎓
+            </div>
+
+            <h1>
+                UNIVERSITY ADMISSION CHALLAN
+            </h1>
+
+            <p>
+                Admission Session 2026
+            </p>
+
+        </div>
+
+
+        <div class="challan-number">
+
+            <p>
+
+                <b>Application No:</b>
+
+                <span id="cApplication"></span>
+
+            </p>
+
+
+            <p>
+
+                <b>Challan No:</b>
+
+                <span id="challanNumber"></span>
+
+            </p>
+
+        </div>
+
+
+        <div class="challan-section">
+
+            <h2>
+                Applicant Information
+            </h2>
+
+
+            <div class="details-grid">
+
+                <p>
+                    <b>Name:</b>
+                    <span id="cName"></span>
+                </p>
+
+
+                <p>
+                    <b>Father Name:</b>
+                    <span id="cFather"></span>
+                </p>
+
+
+                <p>
+                    <b>CNIC:</b>
+                    <span id="cCnic"></span>
+                </p>
+
+
+                <p>
+                    <b>Phone:</b>
+                    <span id="cPhone"></span>
+                </p>
+
+
+                <p>
+                    <b>Program:</b>
+                    <span id="cProgram"></span>
+                </p>
+
+
+                <p>
+                    <b>Campus:</b>
+                    <span id="cCampus"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="challan-section">
+
+            <h2>
+                Fee Details
+            </h2>
+
+
+            <table class="fee-table">
+
+                <tr>
+
+                    <th>
+                        Description
+                    </th>
+
+                    <th>
+                        Amount
+                    </th>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        Application Processing Fee
+                    </td>
+
+                    <td>
+                        Rs. 1,000
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        Admission Processing Charges
+                    </td>
+
+                    <td>
+                        Rs. 500
+                    </td>
+
+                </tr>
+
+
+                <tr class="total-row">
+
+                    <td>
+                        <b>Total Amount</b>
+                    </td>
+
+                    <td>
+                        <b>Rs. 1,500</b>
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+
+        <div class="challan-section">
+
+            <h2>
+                Payment Information
+            </h2>
+
+
+            <p>
+                <b>Bank:</b>
+                University Designated Bank
+            </p>
+
+
+            <p>
+                <b>Due Date:</b>
+                <span id="dueDate"></span>
+            </p>
+
+
+            <p>
+                <b>Payment Method:</b>
+                Bank Counter / Online Payment
+            </p>
+
+        </div>
+
+
+        <div class="copies">
+
+
+            <div class="copy-box">
+
+                <h3>
+                    UNIVERSITY COPY
+                </h3>
+
+                <p>
+                    Application No:
+                    <span id="copy1"></span>
+                </p>
+
+                <p>
+                    Amount:
+                    <b>Rs. 1,500</b>
+                </p>
+
+                <br>
+
+                Applicant Signature:
+
+                __________________
+
+            </div>
+
+
+            <div class="copy-box">
+
+                <h3>
+                    BANK COPY
+                </h3>
+
+                <p>
+                    Application No:
+                    <span id="copy2"></span>
+                </p>
+
+                <p>
+                    Amount:
+                    <b>Rs. 1,500</b>
+                </p>
+
+                <br>
+
+                Bank Stamp:
+
+                __________________
+
+            </div>
+
+
+            <div class="copy-box">
+
+                <h3>
+                    APPLICANT COPY
+                </h3>
+
+                <p>
+                    Application No:
+                    <span id="copy3"></span>
+                </p>
+
+                <p>
+                    Amount:
+                    <b>Rs. 1,500</b>
+                </p>
+
+                <br>
+
+                Applicant Signature:
+
+                __________________
+
+            </div>
+
+        </div>
+
+
+        <div class="buttons no-print">
+
+            <button onclick="window.print()">
+                Print / Save as PDF
+            </button>
+
+
+            <button
+                class="back-btn"
+                onclick="location.href='application.html'"
+            >
+                ← Back to Application
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
